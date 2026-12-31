@@ -1,12 +1,4 @@
 ---
-import {projects} from '../data/projects';
-import '../styles/global.css';
-import {localUrl} from '../utils/url';
+import Home from '../components/Home.astro';
 ---
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width"/><title>黄欣然 — Technical Artist</title><meta name="description" content="黄欣然的技术美术作品集，侧重工具开发与美术管线。"/></head><body>
-<header><a class="brand" href={localUrl('/')}>HX<span>®</span></a><nav><a href="#works">作品 / WORK</a><a href="#about">关于 / ABOUT</a><a href="#contact">联系 ↗</a></nav></header>
-<main><section class="hero"><div class="eyebrow">PORTFOLIO / 2026 — 2027</div><h1>TECHNICAL<br/><span>ARTIST.</span></h1><div class="hero-bottom"><div><h2>黄欣然</h2><p>工具开发与美术管线 · 游戏美术</p></div><a class="button" href="#works">探索作品 ↓</a></div><div class="video-note">[ SHOWREEL / 背景视频待添加 ]</div></section>
-<section class="featured"><span class="eyebrow">01 / FEATURED</span><h2>连接技术与视觉。</h2><p>TOOLS · PIPELINE · MODELING · RIGGING · ANIMATION</p><div class="reel"><span>精选作品轮盘预留</span><p>后续加入作品预览与切换交互</p><a href={localUrl('/projects/ue-tools/')}>查看工具项目 ↗</a></div></section>
-<section id="works"><div class="section-head"><h2>SELECTED<br/>WORKS<span> (06)</span></h2><p>从工具到游戏美术<br/>项目素材陆续补充中</p></div><div class="grid">{projects.map((p,i)=><a class="card" href={localUrl(`projects/${p.slug}/`)}><div class={`placeholder art-${i}`}><span class="index">0{i+1}</span><div class="geometry" aria-hidden="true"></div><span class="media-note">项目封面待添加</span><span class="arrow">↗</span></div><div class="card-info"><h3>{p.title}</h3><span>{p.category}</span></div></a>)}</div></section>
-<section id="about"><div class="section-head"><h2>ABOUT<span> / ME</span></h2></div><div class="about-grid"><div><span class="eyebrow">黄欣然 / TECHNICAL ARTIST</span><h3>用技术支持<br/>美术创作。</h3><p>计算机工程背景，求职方向为技术美术，侧重 Tools / Pipeline，同时参与游戏美术、建模、绑定与动画制作。</p><a class="button" href={localUrl('/resume.md')} download>下载简历（Markdown） ↗</a></div><div><h4>教育 / EDUCATION</h4><p>香港中文大学（深圳） · 计算机工程（工程学士）<br/>预计 2027 年 5 月毕业</p><h4>经历 / EXPERIENCE</h4><p>2026.05 — 2026.09<br/>深圳市心象矩阵网络游戏有限公司<br/>AI 美术技术策划</p><h4>技能 / TOOLKIT</h4><p>Python / C# / C++ / C<br/>UE5 / Unity / Maya / Blender / Houdini（基础地形）<br/>Substance Painter / Photoshop / Procreate<br/>CLIP / PyTorch / TensorFlow / GitHub</p></div></div></section>
-<section id="contact"><span class="eyebrow">LET’S CONNECT</span><h2>一起创造<br/><span>下一种可能。</span></h2><a class="email" href="mailto:sharonhuang2300@outlook.com">sharonhuang2300@outlook.com ↗</a><a href="https://github.com/Hs-2300" target="_blank" rel="noopener noreferrer">GitHub ↗</a></section></main><footer><span>© 黄欣然 / PORTFOLIO</span><a href="#">返回顶部 ↑</a></footer></body></html>
+<Home lang="en"/>

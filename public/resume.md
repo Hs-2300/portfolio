@@ -28,7 +28,7 @@ GitHub：https://github.com/Hs-2300
 
 ## 项目经历
 
-### 2026.10–2026.12｜Gold of historia｜课程项目
+### 2026.10–2026.12｜Gold of Historia｜课程项目
 
 文字类游戏，担任美术，使用 Photoshop 制作美术资产并绘制卡牌。
 
