@@ -1,0 +1,1 @@
+export const localUrl = (p='') => /^(https?:|mailto:|tel:|data:|blob:)/i.test(p) ? p : import.meta.env.BASE_URL.replace(/\/$/,'')+'/'+p.replace(/^\//,'');
